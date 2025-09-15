@@ -20,11 +20,11 @@ This is an **experimental proof of concept**. It is not intended for production 
 
 ### Getting Started
 
-1. Build and run the container as described in the `Dockerfile`.
-`docker build . -t nginx-log-tap`
-`docker run --rm --name example-nginx -p 8080:80 nginx-log-tap`
+1. Build and run the container as described in the `Dockerfile`.  
+`docker build . -t nginx-log-tap`  
+`docker run --rm --name example-nginx -p 8080:80 nginx-log-tap`  
 
-2. In another terminal, exec nginx-log-tap
+2. In another terminal, exec nginx-log-tap  
 `docker exec example-nginx nginx-log-tap`
 
 3. In another terminal run curl, check capture log
